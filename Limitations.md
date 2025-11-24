@@ -8,3 +8,5 @@
 | Model | RandomForest | Try XGBoost, LSTM, BERT |
 | Security | No auth/rate-limit | Add JWT, API key, rate limiting |
 | Performance | Synchronous fetch | Switch to async (aiohttp) |
+
+*Tip: Prioritize real data and robust features for production deployment.*
