@@ -29,5 +29,3 @@ This project is designed to help developers, cybersecurity enthusiasts, and orga
 
 ---
 
-
-*For latest updates, check the GitHub repository regularly.*
