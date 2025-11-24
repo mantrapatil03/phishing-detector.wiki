@@ -1,7 +1,7 @@
 # Prediction
 
 
-## CLI
+## CLI Prediction
 ```bash
 python -m src.predict --url https://example.com
 ```
@@ -12,7 +12,7 @@ Label: legit
 Explanation: Contains HTTPS and no suspicious symbols
 
 ```
-## API
+## API Prediction
 ```
 python -m src.api
 ```
@@ -24,7 +24,9 @@ curl -X POST http://localhost:5000/scan -H "Content-Type: application/json" -d '
 ```
 curl http://localhost:5000/
 ```
-
+### Tips
+* Use API for bulk or automated scanning.
+* JSON response provides explanation for model decisions.
 
 
 
