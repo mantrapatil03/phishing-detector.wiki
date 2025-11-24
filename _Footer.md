@@ -1,1 +1,1 @@
-*For latest updates, check the GitHub repository regularly.*
+Note: For Docker users, skip Python virtual environment setup.
