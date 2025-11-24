@@ -1,1 +1,0 @@
-Note: For Docker users, skip Python virtual environment setup.
