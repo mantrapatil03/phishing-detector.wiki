@@ -1,0 +1,12 @@
+# Phishing Detector Wiki
+- [Home](Home)
+- [Installation](Installation)
+- [Data Preparation](DataPreparation)
+- [Training](Training)
+- [Evaluation](Evaluation)
+- [Prediction](Prediction)
+- [Deployment](Deployment)
+- [Development Notes](DevelopmentNotes)
+- [Contributing](Contributing)
+- [Limitations & Next Steps](Limitations)
+- [Maintainers](Maintainers)
